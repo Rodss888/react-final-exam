@@ -1,0 +1,2546 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+/* =========================================
+   PREMIUM RADIANT BLUE THEME
+========================================= */
+
+:root {
+  --premium-navy: #07152e;
+  --premium-blue: #2563eb;
+  --premium-indigo: #4f46e5;
+  --premium-cyan: #38bdf8;
+  --premium-white: #ffffff;
+  --premium-background: #f0f4fc;
+  --premium-border: #e1e8f5;
+  --premium-text: #10213d;
+  --premium-muted: #64748b;
+
+  --premium-gradient: linear-gradient(
+    125deg,
+    #07152e 0%,
+    #153b9c 40%,
+    #4f46e5 78%,
+    #38bdf8 125%
+  );
+
+  --premium-button: linear-gradient(
+    120deg,
+    #2563eb,
+    #4f46e5
+  );
+
+  --premium-shadow:
+    0 10px 35px rgba(24, 49, 105, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--premium-background);
+  color: var(--premium-text);
+}
+
+/* =========================================
+   LANDING PAGE
+========================================= */
+
+.lp-page {
+  background: var(--premium-background);
+  color: var(--premium-text);
+}
+
+/* Premium Navigation */
+
+.lp-navbar {
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 4px 25px rgba(15, 23, 42, 0.035);
+}
+
+.lp-brand h2 {
+  color: #10213d;
+  font-weight: 800;
+}
+
+.lp-logo,
+.sp-logo {
+  background: var(--premium-button);
+  box-shadow: 0 5px 20px rgba(79, 70, 229, 0.3);
+}
+
+.lp-nav a {
+  color: #475569;
+  transition: color 0.25s ease;
+}
+
+.lp-nav a:hover {
+  color: #4f46e5;
+}
+
+/* Gradient Buttons */
+
+.lp-nav button,
+.lp-cta button {
+  background: var(--premium-button);
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(79, 70, 229, 0.22);
+  border-radius: 10px;
+}
+
+.lp-nav button:hover,
+.lp-cta button:hover {
+  background: linear-gradient(120deg, #1d4ed8, #4338ca);
+  box-shadow: 0 10px 28px rgba(79, 70, 229, 0.35);
+  transform: translateY(-2px);
+}
+
+/* Radiant Hero Section */
+
+.lp-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 90% 5%,
+      rgba(56, 189, 248, 0.55),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 55% 100%,
+      rgba(99, 102, 241, 0.45),
+      transparent 50%
+    ),
+    var(--premium-gradient);
+}
+
+.lp-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.035) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.035) 1px,
+      transparent 1px
+    );
+
+  background-size: 55px 55px;
+}
+
+.lp-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  width: 600px;
+  height: 600px;
+  top: -350px;
+  right: -100px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  box-shadow:
+    0 0 0 50px rgba(255, 255, 255, 0.035),
+    0 0 0 100px rgba(255, 255, 255, 0.025),
+    0 0 0 150px rgba(255, 255, 255, 0.015);
+}
+
+.lp-hero h1 {
+  color: #ffffff;
+  text-shadow: 0 5px 35px rgba(0, 0, 0, 0.18);
+  font-weight: 800;
+}
+
+.lp-hero-content p {
+  color: #dbeafe;
+}
+
+.lp-tag {
+  color: #e0f2fe;
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(125, 211, 252, 0.35);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.08);
+}
+
+.lp-page .lp-primary {
+  background: linear-gradient(135deg, #ffffff, #e0e7ff);
+  color: #1e40af;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.15),
+    0 0 25px rgba(147, 197, 253, 0.15);
+}
+
+.lp-page .lp-primary:hover {
+  background: #ffffff;
+  transform: translateY(-4px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Glass-Inspired Dashboard Preview */
+
+.lp-preview {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.25),
+    0 0 60px rgba(56, 189, 248, 0.16);
+}
+
+.lp-preview-header {
+  background: var(--premium-gradient);
+}
+
+.lp-preview-profile {
+  background: linear-gradient(135deg, #eff6ff, #eef2ff);
+}
+
+.lp-avatar {
+  background: linear-gradient(135deg, #dbeafe, #c7d2fe);
+}
+
+.lp-preview-grid > div {
+  background: linear-gradient(145deg, #ffffff, #f0f4ff);
+  border-color: #e0e7ff;
+  color: #243b70;
+}
+
+/* Landing Page Feature Cards */
+
+.lp-features {
+  background:
+    radial-gradient(
+      ellipse at 10% 10%,
+      rgba(147, 197, 253, 0.13),
+      transparent 40%
+    ),
+    #f4f7fc;
+}
+
+.lp-features h2,
+.lp-cta h2 {
+  color: var(--premium-navy);
+}
+
+.lp-section-label {
+  color: #4f46e5;
+}
+
+.lp-feature-card {
+  background: linear-gradient(145deg, #ffffff, #fafdff);
+  border: 1px solid var(--premium-border);
+  box-shadow: var(--premium-shadow);
+  transition: all 0.3s ease;
+}
+
+.lp-feature-card:hover {
+  border-color: #a5b4fc;
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 15px 40px rgba(79, 70, 229, 0.12);
+}
+
+.lp-feature-icon {
+  background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+  box-shadow: 0 4px 15px rgba(79, 70, 229, 0.08);
+}
+
+.lp-feature-card h3 {
+  color: var(--premium-navy);
+}
+
+.lp-cta {
+  background: linear-gradient(120deg, #ffffff, #eef2ff);
+}
+
+.lp-footer {
+  background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(79, 70, 229, 0.25),
+      transparent 50%
+    ),
+    #07152e;
+}
+
+/* =========================================
+   PREMIUM ACADEMIC DASHBOARD
+========================================= */
+
+.sp-shell {
+  --primary: #4f46e5;
+  --navy: #10213d;
+  --light-blue: #e0e7ff;
+  --background: #f0f4fc;
+  --muted: #64748b;
+  --border: #e1e8f5;
+
+  background:
+    radial-gradient(
+      ellipse at 90% 10%,
+      rgba(165, 180, 252, 0.1),
+      transparent 45%
+    ),
+    #f0f4fc;
+
+  color: var(--premium-text);
+}
+
+/* Midnight Navy Sidebar */
+
+.sp-sidebar {
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(37, 99, 235, 0.22),
+      transparent 45%
+    ),
+    linear-gradient(
+      180deg,
+      #0b1935,
+      #07152e 65%,
+      #091a36
+    );
+
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 5px 0 25px rgba(15, 23, 42, 0.06);
+}
+
+.sp-brand h2 {
+  color: #ffffff;
+}
+
+.sp-brand span {
+  color: #94a8c8;
+}
+
+.sp-shell .sp-menu-label {
+  color: #8398b8;
+}
+
+.sp-shell .sp-nav-item {
+  color: #b2c3dc;
+  border: 1px solid transparent;
+  transition: all 0.25s ease;
+}
+
+.sp-shell .sp-nav-item:hover {
+  background: rgba(99, 102, 241, 0.12);
+  border-color: rgba(129, 140, 248, 0.12);
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+.sp-shell .sp-nav-item.sp-active {
+  background: linear-gradient(
+    110deg,
+    #1d4ed8,
+    #4f46e5
+  );
+
+  color: #ffffff;
+  border: 1px solid rgba(147, 197, 253, 0.25);
+
+  box-shadow:
+    0 5px 20px rgba(37, 99, 235, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.sp-sidebar-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sp-sidebar-bottom strong {
+  color: #ffffff;
+}
+
+.sp-sidebar-bottom p {
+  color: #94a8c8;
+}
+
+.sp-sidebar .sp-small-avatar {
+  background: var(--premium-button);
+  color: #ffffff;
+  box-shadow: 0 3px 15px rgba(79, 70, 229, 0.25);
+}
+
+/* Premium Topbar */
+
+.sp-topbar {
+  position: relative;
+  z-index: 85;
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid var(--premium-border);
+  box-shadow: 0 3px 20px rgba(15, 23, 42, 0.025);
+}
+
+.sp-topbar h2 {
+  color: var(--premium-navy);
+  font-weight: 800;
+}
+
+.sp-small-avatar {
+  background: linear-gradient(135deg, #dbeafe, #c7d2fe);
+  color: #3730a3;
+}
+
+/* =========================================
+   RADIANT WELCOME BANNER
+========================================= */
+
+.sp-welcome {
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(56, 189, 248, 0.65),
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 65% 100%,
+      rgba(129, 140, 248, 0.4),
+      transparent 55%
+    ),
+    linear-gradient(
+      125deg,
+      #07152e 0%,
+      #153b9c 45%,
+      #4f46e5 100%
+    );
+
+  border: 1px solid rgba(147, 197, 253, 0.35);
+
+  box-shadow:
+    0 15px 35px rgba(30, 64, 175, 0.16);
+}
+
+.sp-welcome::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  right: -65px;
+  top: -80px;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 50%;
+
+  border: 1px solid rgba(255, 255, 255, 0.16);
+
+  box-shadow:
+    0 0 0 30px rgba(255, 255, 255, 0.04),
+    0 0 0 60px rgba(255, 255, 255, 0.035),
+    0 0 0 90px rgba(255, 255, 255, 0.025);
+}
+
+.sp-welcome::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.045) 50%,
+    transparent 80%
+  );
+}
+
+.sp-welcome h1 {
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  text-shadow: 0 3px 20px rgba(0, 0, 0, 0.15);
+}
+
+.sp-welcome-text span {
+  color: #bae6fd;
+}
+
+.sp-welcome-icon {
+  color: #dbeafe;
+  opacity: 0.6;
+
+  filter: drop-shadow(
+    0 0 18px rgba(125, 211, 252, 0.4)
+  );
+}
+
+/* =========================================
+   STUDENT INFORMATION AND ACADEMIC CARDS
+========================================= */
+
+.sp-panel {
+  background: linear-gradient(145deg, #ffffff, #fcfdff);
+  border: 1px solid var(--premium-border);
+  border-radius: 18px;
+  box-shadow: var(--premium-shadow);
+}
+
+.sp-panel-heading {
+  color: #4f46e5;
+  border-bottom-color: #e8edf7;
+}
+
+.sp-panel-heading h2,
+.sp-profile h3,
+.sp-section-title h2 {
+  color: var(--premium-navy);
+  font-weight: 700;
+}
+
+.sp-avatar {
+  background: linear-gradient(
+    135deg,
+    #dbeafe,
+    #c7d2fe,
+    #bfdbfe
+  );
+
+  color: #3730a3;
+  border: 1px solid rgba(129, 140, 248, 0.18);
+  box-shadow: 0 5px 20px rgba(79, 70, 229, 0.12);
+}
+
+.sp-info-list > div {
+  background: linear-gradient(135deg, #f7f9fd, #eef3fc);
+  border: 1px solid #edf1f9;
+  transition: all 0.2s ease;
+}
+
+.sp-info-list > div:hover {
+  border-color: #c7d2fe;
+}
+
+.sp-info-list strong {
+  color: #10213d;
+}
+
+/* Premium Shortcut Cards */
+
+.sp-shell .sp-shortcut {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(145deg, #ffffff, #fafdff);
+  border: 1px solid var(--premium-border);
+  border-radius: 16px;
+  box-shadow: var(--premium-shadow);
+  transition: all 0.3s ease;
+}
+
+.sp-shell .sp-shortcut::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 3px;
+  opacity: 0;
+  pointer-events: none;
+
+  background: linear-gradient(
+    90deg,
+    #2563eb,
+    #4f46e5,
+    #38bdf8
+  );
+
+  transition: opacity 0.25s ease;
+}
+
+.sp-shell .sp-shortcut:hover {
+  transform: translateY(-5px);
+  border-color: #a5b4fc;
+
+  box-shadow:
+    0 15px 35px rgba(79, 70, 229, 0.13);
+}
+
+.sp-shell .sp-shortcut:hover::before {
+  opacity: 1;
+}
+
+.sp-card-icon {
+  background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+  color: #4338ca;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.07);
+}
+
+.sp-shortcut h3 {
+  color: var(--premium-navy);
+}
+
+.sp-card-link {
+  color: #4f46e5;
+}
+
+/* =========================================
+   ACADEMIC TABLES
+========================================= */
+
+.sp-shell .sp-table thead {
+  background: linear-gradient(120deg, #eef2ff, #e0edff);
+  color: #243b70;
+}
+
+.sp-shell .sp-table th {
+  font-weight: 700;
+}
+
+.sp-shell .sp-table td {
+  border-bottom-color: #e8edf7;
+}
+
+.sp-shell .sp-table tbody tr:hover {
+  background: #f8faff;
+}
+
+.sp-empty {
+  color: #a5b4fc;
+}
+
+/* =========================================
+   ACCOUNT DROPDOWN
+========================================= */
+
+.sp-shell .sp-account-trigger {
+  background: transparent;
+  border: 1px solid transparent;
+}
+
+.sp-shell .sp-account-trigger:hover,
+.sp-shell .sp-account-trigger[aria-expanded="true"] {
+  background: linear-gradient(135deg, #eff6ff, #eef2ff);
+  border-color: #e0e7ff;
+}
+
+.sp-account-dropdown {
+  background: #ffffff;
+  border: 1px solid #e0e7ff;
+  border-radius: 16px;
+
+  box-shadow:
+    0 20px 50px rgba(15, 23, 42, 0.13),
+    0 0 20px rgba(79, 70, 229, 0.04);
+}
+
+.sp-dropdown-heading {
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  border-radius: 10px;
+  border-bottom: none;
+}
+
+.sp-shell .sp-account-option:hover {
+  background: #eef2ff;
+  color: #4338ca;
+}
+
+.sp-shell .sp-account-option svg {
+  color: #4f46e5;
+}
+
+.sp-shell .sp-logout,
+.sp-shell .sp-logout svg {
+  color: #dc2626;
+}
+
+.sp-shell .sp-logout:hover {
+  background: #fff1f2;
+  color: #be123c;
+}
+
+/* =========================================
+   PREMIUM LOGIN AND REGISTRATION MODAL
+========================================= */
+
+.lp-login-overlay {
+  background: rgba(7, 21, 46, 0.72);
+
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+.lp-login-card {
+  box-sizing: border-box;
+  background: linear-gradient(145deg, #ffffff, #f8faff);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 24px;
+
+  box-shadow:
+    0 30px 100px rgba(0, 0, 0, 0.3),
+    0 0 45px rgba(79, 70, 229, 0.14);
+}
+
+.lp-login-card h2 {
+  color: var(--premium-navy);
+  font-weight: 800;
+}
+
+.lp-login-icon {
+  background: linear-gradient(135deg, #dbeafe, #c7d2fe);
+  color: #4338ca;
+
+  box-shadow:
+    0 7px 25px rgba(79, 70, 229, 0.14);
+}
+
+.lp-login-card input {
+  box-sizing: border-box;
+  background: #f8faff;
+  border: 1px solid #dbe3f1;
+  border-radius: 11px;
+}
+
+.lp-login-card input:focus {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+
+.lp-login-card .lp-login-submit {
+  background: var(--premium-button);
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(79, 70, 229, 0.22);
+}
+
+.lp-login-card .lp-login-submit:hover {
+  background: linear-gradient(120deg, #1d4ed8, #4338ca);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(79, 70, 229, 0.3);
+}
+
+.lp-login-close {
+  background: #eef2ff;
+  color: #64748b;
+}
+
+/* =========================================
+   STUDENT MANAGEMENT SYSTEM
+========================================= */
+
+.rm-manager .rm-header {
+  background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(56, 189, 248, 0.5),
+      transparent 45%
+    ),
+    var(--premium-gradient);
+
+  border: 1px solid rgba(147, 197, 253, 0.25);
+  box-shadow: var(--premium-shadow);
+}
+
+.rm-manager .rm-panel {
+  background: #ffffff;
+  border: 1px solid var(--premium-border);
+  box-shadow: var(--premium-shadow);
+  border-radius: 18px;
+}
+
+.rm-manager h2 {
+  color: var(--premium-navy);
+}
+
+.rm-manager input {
+  background: #f8faff;
+  border-color: #dbe3f1;
+}
+
+.rm-manager input:focus {
+  border-color: #818cf8;
+  outline: 3px solid rgba(129, 140, 248, 0.13);
+}
+
+.rm-manager form button,
+.sp-back-button {
+  background: var(--premium-button);
+  border: none;
+  color: #ffffff;
+  box-shadow: 0 5px 18px rgba(79, 70, 229, 0.2);
+}
+
+.rm-manager form button:hover,
+.sp-back-button:hover {
+  background: linear-gradient(120deg, #1d4ed8, #4338ca);
+}
+
+.rm-manager th {
+  background: linear-gradient(120deg, #10213d, #243b70);
+  color: #ffffff;
+}
+
+.rm-manager .rm-delete {
+  background: linear-gradient(120deg, #ef4444, #dc2626);
+}
+
+.sp-shell .sp-manager-button {
+  background: #ffffff;
+  border-color: #c7d2fe;
+  color: #4338ca;
+}
+
+.sp-shell .sp-manager-button:hover {
+  background: #eef2ff;
+}
+
+/* =========================================
+   MOBILE DESIGN
+========================================= */
+
+@media (max-width: 850px) {
+  .sp-sidebar {
+    box-shadow: 10px 0 40px rgba(0, 0, 0, 0.2);
+  }
+
+  .sp-topbar {
+    z-index: 85;
+  }
+
+  .lp-hero::after {
+    opacity: 0.5;
+  }
+}
+
+@media (max-width: 550px) {
+  .sp-welcome::before {
+    opacity: 0.5;
+  }
+
+  .sp-panel,
+  .sp-shell .sp-shortcut {
+    border-radius: 14px;
+  }
+
+  .lp-login-card {
+    border-radius: 20px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .sp-shell *,
+  .lp-page *,
+  .lp-login-card * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* CUSTOM SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #edf2f8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b5c3e0;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #818cf8;
+}
+
+::selection {
+  background: #c7d2fe;
+  color: #172554;
+}
+/* =========================================
+   PREMIUM UI REFINEMENT
+========================================= */
+
+/* PREMIUM TYPOGRAPHY */
+
+body,
+.lp-page,
+.sp-shell,
+.lp-login-card,
+.rm-manager {
+  font-family: 'Inter', -apple-system,
+    BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+/* SIDEBAR REFINEMENT */
+
+.sp-sidebar {
+  padding: 26px 16px;
+}
+
+.sp-brand {
+  margin-bottom: 36px;
+}
+
+.sp-brand h2 {
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: -0.9px;
+}
+
+.sp-brand span {
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.sp-navigation {
+  gap: 5px;
+}
+
+.sp-shell .sp-nav-item {
+  padding: 13px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 10px;
+}
+
+.sp-shell .sp-nav-item.sp-active {
+  font-weight: 600;
+}
+
+/* STICKY TOP NAVIGATION */
+
+.sp-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 85;
+  min-height: 76px;
+  padding: 15px 28px;
+}
+
+.sp-topbar h2 {
+  font-size: 23px;
+  font-weight: 750;
+  letter-spacing: -0.9px;
+}
+
+.sp-topbar p {
+  font-size: 11px;
+  font-weight: 400;
+}
+
+/* MAIN CONTENT SPACING */
+
+.sp-content {
+  padding: 24px;
+  max-width: 1600px;
+}
+
+/* COMPACT WELCOME BANNER */
+
+.sp-welcome {
+  min-height: 180px;
+  padding: 30px 34px;
+  margin-bottom: 20px;
+  border-radius: 18px;
+}
+
+.sp-welcome h1 {
+  font-size: clamp(27px, 3vw, 38px);
+  font-weight: 750;
+  letter-spacing: -1.5px;
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.sp-welcome-text span {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.sp-shell .sp-welcome p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.sp-welcome-icon svg {
+  width: 100px;
+  height: 100px;
+}
+
+/* STUDENT INFORMATION PANEL */
+
+.sp-panel {
+  padding: 22px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(24, 49, 105, 0.055);
+}
+
+.sp-panel-heading {
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+
+.sp-panel-heading h2 {
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -0.4px;
+}
+
+/* STUDENT PROFILE */
+
+.sp-profile {
+  gap: 16px;
+  padding: 4px 0 18px;
+}
+
+.sp-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.sp-profile h3 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+}
+
+.sp-profile p {
+  font-size: 12px;
+}
+
+/* INFORMATION FIELDS */
+
+.sp-info-list {
+  gap: 10px;
+}
+
+.sp-info-list > div {
+  padding: 14px 16px;
+  gap: 7px;
+  border-radius: 10px;
+}
+
+.sp-info-list span {
+  font-size: 11px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.sp-info-list strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ACADEMIC OVERVIEW */
+
+.sp-section-title {
+  margin: 24px 0 16px;
+}
+
+.sp-section-title h2 {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+}
+
+.sp-section-title p {
+  font-size: 12px;
+}
+
+.sp-card-grid {
+  gap: 16px;
+}
+
+/* PREMIUM ACADEMIC CARDS */
+
+.sp-shell .sp-shortcut {
+  min-height: 160px;
+  padding: 20px;
+  gap: 10px;
+  border-radius: 14px;
+}
+
+.sp-card-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+}
+
+.sp-shortcut h3 {
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -0.3px;
+}
+
+.sp-shortcut p {
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.sp-card-link {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* INDIVIDUAL CARD ACCENTS */
+
+.sp-shortcut:nth-child(1) .sp-card-icon {
+  background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+  color: #2563eb;
+}
+
+.sp-shortcut:nth-child(2) .sp-card-icon {
+  background: linear-gradient(135deg, #e0e7ff, #c7d2fe);
+  color: #4f46e5;
+}
+
+.sp-shortcut:nth-child(3) .sp-card-icon {
+  background: linear-gradient(135deg, #cffafe, #bae6fd);
+  color: #0369a1;
+}
+
+.sp-shortcut:nth-child(4) .sp-card-icon {
+  background: linear-gradient(135deg, #ede9fe, #ddd6fe);
+  color: #7c3aed;
+}
+
+.sp-shortcut:nth-child(5) .sp-card-icon {
+  background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+  color: #4338ca;
+}
+
+/* ACCOUNT DROPDOWN REFINEMENT */
+
+.sp-account-name strong {
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.sp-account-name p {
+  font-size: 11px;
+}
+
+.sp-account-dropdown {
+  padding: 8px;
+  border-radius: 15px;
+}
+
+.sp-shell .sp-account-option {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 13px;
+}
+
+/* ACADEMIC TABLES */
+
+.sp-shell .sp-table th {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.sp-shell .sp-table td {
+  font-size: 13px;
+}
+
+/* SMOOTH PANEL ENTRANCE */
+
+.sp-panel,
+.sp-welcome,
+.sp-card-grid {
+  animation: premiumFadeIn 0.35s ease-out;
+}
+
+@keyframes premiumFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* LANDING PAGE TYPOGRAPHY */
+
+.lp-hero h1 {
+  font-weight: 750;
+  letter-spacing: -3px;
+  line-height: 1.1;
+}
+
+.lp-hero-content p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.85;
+}
+
+.lp-brand h2 {
+  font-weight: 750;
+  letter-spacing: -1px;
+}
+
+.lp-feature-card h3 {
+  font-weight: 650;
+  letter-spacing: -0.4px;
+}
+
+.lp-feature-card p {
+  font-size: 13px;
+}
+
+/* LOGIN AND REGISTRATION */
+
+.lp-login-card h2 {
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -0.8px;
+}
+
+.lp-login-card input {
+  font-size: 14px;
+}
+
+.lp-login-card label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.lp-login-card .lp-login-submit {
+  font-size: 14px;
+  font-weight: 650;
+}
+
+/* TABLET OPTIMIZATION */
+
+@media (max-width: 850px) {
+  .sp-content {
+    padding: 18px;
+  }
+
+  .sp-topbar {
+    min-height: 70px;
+    padding: 14px 18px;
+  }
+
+  .sp-welcome {
+    padding: 26px;
+  }
+}
+
+/* MOBILE OPTIMIZATION */
+
+@media (max-width: 550px) {
+  .sp-content {
+    padding: 14px;
+  }
+
+  .sp-topbar {
+    padding: 12px 14px;
+  }
+
+  .sp-topbar h2 {
+    font-size: 18px;
+  }
+
+  .sp-welcome {
+    min-height: 160px;
+    padding: 24px;
+  }
+
+  .sp-welcome h1 {
+    font-size: 27px;
+    letter-spacing: -1px;
+  }
+
+  .sp-panel {
+    padding: 18px;
+  }
+
+  .sp-profile h3 {
+    font-size: 18px;
+  }
+
+  .sp-avatar {
+    width: 54px;
+    height: 54px;
+    font-size: 19px;
+  }
+
+  .sp-shell .sp-shortcut {
+    min-height: 145px;
+  }
+
+  .lp-hero h1 {
+    font-size: 38px;
+    letter-spacing: -1.8px;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .sp-panel,
+  .sp-welcome,
+  .sp-card-grid {
+    animation: none;
+  }
+}
+
+/* =========================================
+   PREMIUM STUDENT PROFILE PHOTOS
+========================================= */
+
+/* Student Avatar */
+
+.sp-photo-avatar {
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sp-photo-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.sp-photo-avatar > span {
+  font-weight: 700;
+}
+
+/* Main Student Profile */
+
+.sp-profile .sp-photo-avatar {
+  width: 86px;
+  height: 86px;
+  border-radius: 20px;
+  border: 3px solid #ffffff;
+
+  box-shadow:
+    0 0 0 2px #c7d2fe,
+    0 8px 25px rgba(79, 70, 229, 0.15);
+}
+
+/* Top-right Profile */
+
+.sp-account-trigger .sp-photo-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+
+  box-shadow:
+    0 0 0 1px #c7d2fe,
+    0 3px 10px rgba(79, 70, 229, 0.1);
+}
+
+/* Sidebar Profile */
+
+.sp-sidebar-bottom .sp-photo-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+}
+
+/* Student Profile Information */
+
+.sp-profile-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.sp-photo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.sp-photo-actions input[hidden] {
+  display: none !important;
+}
+
+/* Upload / Change Profile Button */
+
+.sp-shell .sp-change-photo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #eff6ff, #eef2ff);
+  color: #4338ca;
+  border: 1px solid #c7d2fe;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.sp-shell .sp-change-photo:hover {
+  background: linear-gradient(120deg, #2563eb, #4f46e5);
+  color: #ffffff;
+  border-color: transparent;
+
+  box-shadow:
+    0 4px 15px rgba(79, 70, 229, 0.2);
+}
+
+/* Remove Photo Button */
+
+.sp-shell .sp-remove-photo {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  background: #fff1f2;
+  color: #be123c;
+  border: 1px solid #ffe4e6;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.sp-shell .sp-remove-photo:hover {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.sp-shell .sp-change-photo:disabled,
+.sp-shell .sp-remove-photo:disabled,
+.lp-login-card button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   REGISTRATION PHOTO UPLOAD
+========================================= */
+
+.sp-photo-upload-box {
+  padding: 15px;
+  background: linear-gradient(
+    135deg,
+    #f8faff,
+    #eef2ff
+  );
+
+  border: 1px dashed #a5b4fc;
+  border-radius: 12px;
+}
+
+.sp-photo-upload-box small {
+  display: block;
+  font-size: 11px;
+  color: #64748b;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.lp-login-card .sp-photo-upload-box input {
+  max-width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.sp-photo-upload-box input::file-selector-button {
+  padding: 10px 14px;
+  margin-right: 10px;
+  background: linear-gradient(120deg, #2563eb, #4f46e5);
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =========================================
+   PHOTO STATUS MESSAGES
+========================================= */
+
+.sp-photo-success {
+  background: #ecfdf5;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+  border-radius: 9px;
+  padding: 12px;
+  font-size: 12px;
+  margin: 12px 0;
+}
+
+.sp-photo-error {
+  background: #fff1f2;
+  color: #be123c;
+  border: 1px solid #fecdd3;
+  border-radius: 9px;
+  padding: 12px;
+  font-size: 12px;
+  margin: 12px 0;
+}
+
+/* Hidden Sections */
+
+.sp-shell[hidden],
+.sp-original-manager[hidden] {
+  display: none !important;
+}
+
+/* =========================================
+   MOBILE PROFILE OPTIMIZATION
+========================================= */
+
+@media (max-width: 550px) {
+
+  .sp-profile .sp-photo-avatar {
+    width: 65px;
+    height: 65px;
+    border-radius: 15px;
+  }
+
+  .sp-account-trigger .sp-photo-avatar {
+    width: 36px;
+    height: 36px;
+  }
+
+  .sp-photo-actions {
+    gap: 6px;
+  }
+
+  .sp-shell .sp-change-photo,
+  .sp-shell .sp-remove-photo {
+    font-size: 10px;
+    padding: 7px 9px;
+  }
+
+  .sp-photo-upload-box {
+    padding: 12px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sp-change-photo,
+  .sp-remove-photo {
+    transition: none !important;
+  }
+
+}
+
+/* =========================================
+   STUDENT ACADEMIC RECORDS
+========================================= */
+
+/* Academic Card Record Counter */
+
+.sp-shortcut-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+}
+
+.sp-record-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 9px;
+  border-radius: 7px;
+  background: #eef2ff;
+  border: 1px solid #e0e7ff;
+  color: #4338ca;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Academic Table Information */
+
+.sp-record-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 16px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.sp-readonly-label {
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #eef2ff;
+  color: #4338ca;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* FINANCIAL SUMMARY */
+
+.sp-finance-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.sp-finance-summary article {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  border: 1px solid #e1e8f5;
+  border-radius: 13px;
+  background: linear-gradient(
+    145deg,
+    #f8faff,
+    #eef2ff
+  );
+}
+
+.sp-finance-summary article span {
+  font-size: 12px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.sp-finance-summary article strong {
+  font-size: clamp(16px, 2vw, 26px);
+  font-weight: 750;
+  letter-spacing: -0.7px;
+  color: #10213d;
+  overflow-wrap: anywhere;
+}
+
+.sp-finance-summary article .sp-paid-value {
+  color: #15803d;
+}
+
+.sp-finance-summary article .sp-balance-value {
+  color: #4338ca;
+}
+
+/* ACADEMIC TABLES */
+
+.sp-shell .sp-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #e1e8f5;
+  border-radius: 11px;
+}
+
+.sp-shell .sp-table {
+  min-width: 520px;
+}
+
+.sp-shell .sp-table th {
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+.sp-shell .sp-table td {
+  color: #334155;
+  font-size: 13px;
+}
+
+.sp-shell .sp-table tbody tr:nth-child(even) {
+  background: #fafbff;
+}
+
+/* MOBILE OPTIMIZATION */
+
+@media (max-width: 650px) {
+
+  .sp-finance-summary {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .sp-finance-summary article {
+    padding: 16px;
+    gap: 10px;
+  }
+
+  .sp-record-badge {
+    font-size: 9px;
+  }
+}
+
+/* =========================================
+   GRAPHITE & COPPER
+   PREMIUM ENGINEERING THEME
+========================================= */
+
+:root {
+  --eng-black: #101114;
+  --eng-graphite: #22242a;
+  --eng-copper: #b45324;
+  --eng-orange: #ea8538;
+  --eng-gold: #ffb779;
+
+  --eng-background: #f4f2ef;
+  --eng-card: #ffffff;
+  --eng-soft: #f8f5f2;
+  --eng-border: #e8e2dc;
+
+  --eng-text: #17181c;
+  --eng-muted: #74716f;
+
+  --eng-accent-gradient:
+    linear-gradient(
+      120deg,
+      #a9441c,
+      #c2622e,
+      #dc7936
+    );
+
+  --eng-radiant-gradient:
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(255, 161, 79, 0.65),
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 75% 100%,
+      rgba(180, 83, 36, 0.45),
+      transparent 55%
+    ),
+    linear-gradient(
+      125deg,
+      #101114 0%,
+      #24201e 30%,
+      #64321f 65%,
+      #b45324 100%
+    );
+
+  --eng-shadow:
+    0 8px 30px rgba(40, 28, 20, 0.07);
+
+  --eng-glow:
+    0 8px 25px rgba(180, 83, 36, 0.2);
+}
+
+/* =========================================
+   ADMIN DASHBOARD BACKGROUND
+========================================= */
+
+.adm-shell {
+  --navy: #101114;
+  --blue: #b45324;
+  --indigo: #b45324;
+  --text: #17181c;
+  --muted: #74716f;
+  --border: #e8e2dc;
+
+  background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(234, 133, 56, 0.08),
+      transparent 45%
+    ),
+    #f4f2ef;
+
+  color: var(--eng-text);
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.adm-shell .adm-sidebar {
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(180, 83, 36, 0.2),
+      transparent 45%
+    ),
+    linear-gradient(
+      180deg,
+      #17181b,
+      #101114 55%,
+      #151210
+    );
+
+  border-right: 1px solid #292521;
+}
+
+.adm-shell .adm-logo {
+  background: var(--eng-accent-gradient);
+  color: #ffffff;
+
+  box-shadow:
+    0 6px 24px rgba(234, 133, 56, 0.23);
+}
+
+.adm-shell .adm-brand h2 {
+  color: #ffffff;
+}
+
+.adm-shell .adm-brand p {
+  color: #a8a29e;
+}
+
+.adm-shell .adm-menu-label {
+  color: #938b84;
+}
+
+.adm-shell .adm-navigation button {
+  color: #bcb8b5;
+}
+
+.adm-shell .adm-navigation button:hover {
+  background: rgba(234, 133, 56, 0.09);
+  color: #ffb779;
+}
+
+.adm-shell .adm-navigation button.adm-active {
+  background:
+    linear-gradient(
+      120deg,
+      #71371f,
+      #a34c25
+    );
+
+  color: #ffffff;
+
+  border: 1px solid rgba(255, 183, 121, 0.25);
+
+  box-shadow:
+    0 5px 22px rgba(180, 83, 36, 0.2);
+}
+
+.adm-shell .adm-navigation button.adm-active svg {
+  color: #ffd1a3;
+}
+
+.adm-shell .adm-sidebar .adm-avatar {
+  background: var(--eng-accent-gradient);
+  color: #ffffff;
+}
+
+.adm-shell .adm-sidebar .adm-profile p {
+  color: #a8a29e;
+}
+
+.adm-shell .adm-logout {
+  background: rgba(239, 68, 68, 0.07);
+  color: #fca5a5;
+}
+
+.adm-shell .adm-logout:hover {
+  background: rgba(239, 68, 68, 0.15);
+}
+
+/* =========================================
+   TOPBAR
+========================================= */
+
+.adm-shell .adm-topbar {
+  background: #ffffff;
+
+  border-bottom:
+    1px solid var(--eng-border);
+
+  box-shadow:
+    0 4px 20px rgba(30, 25, 20, 0.03);
+}
+
+.adm-shell .adm-topbar h2 {
+  color: var(--eng-text);
+}
+
+.adm-shell .adm-topbar p {
+  color: var(--eng-muted);
+}
+
+.adm-shell .adm-toggle,
+.adm-shell .adm-icon-button {
+  background: #f8eee6;
+  border-color: #ead7c8;
+  color: #a9441c;
+}
+
+.adm-shell .adm-toggle:hover,
+.adm-shell .adm-icon-button:hover {
+  background: #f2dfd0;
+}
+
+/* =========================================
+   RADIANT HERO BANNERS
+========================================= */
+
+.adm-shell .adm-welcome,
+.adm-shell .svp-hero,
+.adm-shell .adm-selected-student {
+  background: var(--eng-radiant-gradient);
+
+  color: #ffffff;
+
+  box-shadow:
+    0 15px 35px rgba(70, 38, 20, 0.16);
+}
+
+.adm-shell .adm-welcome h1,
+.adm-shell .svp-hero h1,
+.adm-shell .adm-selected-student h3 {
+  color: #ffffff;
+}
+
+.adm-shell .adm-welcome span,
+.adm-shell .svp-hero-info span {
+  color: #ffd4b0;
+}
+
+.adm-shell .adm-welcome p,
+.adm-shell .svp-hero-info p,
+.adm-shell .adm-selected-student p {
+  color: #f0ded0;
+}
+
+.adm-shell .adm-welcome-icon {
+  color: rgba(255, 213, 177, 0.45);
+}
+
+.adm-shell .adm-welcome-button,
+.adm-shell .svp-edit-button {
+  background:
+    linear-gradient(
+      135deg,
+      #ffffff,
+      #f6e8da
+    );
+
+  color: #783a20;
+
+  box-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.adm-shell .adm-welcome-button:hover,
+.adm-shell .svp-edit-button:hover {
+  background: #ffdfc2;
+}
+
+/* =========================================
+   PANELS AND STATISTICS
+========================================= */
+
+.adm-shell .adm-panel,
+.adm-shell .adm-stat,
+.adm-shell .svp-stat {
+  background:
+    linear-gradient(
+      145deg,
+      #ffffff,
+      #fdfcfb
+    );
+
+  border: 1px solid var(--eng-border);
+  box-shadow: var(--eng-shadow);
+}
+
+.adm-shell .adm-stat:hover {
+  box-shadow:
+    0 12px 32px rgba(180, 83, 36, 0.12);
+}
+
+.adm-shell .adm-stat-icon,
+.adm-shell .adm-module-icon,
+.adm-shell .adm-avatar {
+  background:
+    linear-gradient(
+      135deg,
+      #f8eee6,
+      #f1d6c1
+    );
+
+  color: #a9441c;
+}
+
+.adm-shell .adm-stat h2,
+.adm-shell .adm-panel-heading h2,
+.adm-shell .svp-stat strong,
+.adm-shell .svp-section-heading h2 {
+  color: var(--eng-text);
+}
+
+.adm-shell .adm-stat p,
+.adm-shell .adm-stat small,
+.adm-shell .adm-panel-heading p,
+.adm-shell .svp-stat span,
+.adm-shell .svp-section-heading p {
+  color: var(--eng-muted);
+}
+
+/* =========================================
+   PRIMARY AND SECONDARY BUTTONS
+========================================= */
+
+.adm-shell .adm-primary {
+  background: var(--eng-accent-gradient);
+  color: #ffffff;
+
+  border: 1px solid transparent;
+
+  box-shadow:
+    0 5px 18px rgba(180, 83, 36, 0.18);
+}
+
+.adm-shell .adm-primary:hover {
+  background:
+    linear-gradient(
+      120deg,
+      #8c3816,
+      #b45324
+    );
+}
+
+.adm-shell .adm-secondary {
+  background: #faf6f2;
+  border-color: #e7d6c8;
+  color: #9a431d;
+}
+
+.adm-shell .adm-secondary:hover {
+  background: #f5e7db;
+}
+
+.adm-shell .adm-edit {
+  background: #f7e8dc;
+  color: #9a431d;
+}
+
+.adm-shell .adm-edit:hover {
+  background: #a9441c;
+  color: #ffffff;
+}
+
+/* Retain red for destructive actions */
+
+.adm-shell .adm-delete {
+  background: #fff1f2;
+  color: #be123c;
+  border-color: #ffe4e6;
+}
+
+.adm-shell .adm-delete:hover:not(:disabled) {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+/* =========================================
+   STUDENT TABLES
+========================================= */
+
+.adm-shell .adm-table-wrapper {
+  border-color: var(--eng-border);
+}
+
+.adm-shell .adm-table th {
+  background: #242321;
+  color: #f5d6bc;
+  font-weight: 650;
+}
+
+.adm-shell .adm-table td {
+  color: #3f3b38;
+  border-bottom-color: #eee9e4;
+}
+
+.adm-shell .adm-table tbody tr:nth-child(even) {
+  background: #faf8f5;
+}
+
+.adm-shell .adm-table tbody tr:hover {
+  background: #f8f0e8;
+}
+
+.adm-shell .adm-student-cell strong {
+  color: var(--eng-text);
+}
+
+/* =========================================
+   FORM INPUTS AND SELECT MENUS
+========================================= */
+
+.adm-shell .adm-search,
+.adm-shell .adm-toolbar select,
+.adm-shell .adm-form-grid input,
+.adm-shell .adm-form-grid select,
+.adm-shell .adm-student-select {
+  background: #fcfbf9;
+  border-color: #e5ddd6;
+  color: var(--eng-text);
+}
+
+.adm-shell .adm-search input {
+  background: transparent;
+  color: var(--eng-text);
+}
+
+.adm-shell .adm-search:focus-within {
+  border-color: #c2622e;
+}
+
+.adm-shell button:focus-visible,
+.adm-shell input:focus-visible,
+.adm-shell select:focus-visible {
+  outline-color: #b45324;
+}
+
+.adm-shell .adm-form-grid input:focus,
+.adm-shell .adm-form-grid select:focus {
+  border-color: #c2622e;
+  box-shadow:
+    0 0 0 3px rgba(180, 83, 36, 0.09);
+}
+
+.adm-shell .adm-form-grid input[readonly] {
+  background: #f5e7db;
+  color: #9a431d;
+}
+
+.adm-shell .adm-academic-form {
+  background:
+    linear-gradient(
+      145deg,
+      #faf7f3,
+      #f6eee6
+    );
+
+  border-color: #e8d9cc;
+}
+
+/* =========================================
+   ACADEMIC OVERVIEW
+========================================= */
+
+.adm-shell .adm-module-list button {
+  background: #faf8f5;
+  border-color: #eee6df;
+  color: var(--eng-text);
+}
+
+.adm-shell .adm-module-list button:hover {
+  background: #f5e7db;
+  border-color: #e8c9b3;
+}
+
+.adm-shell .adm-module-list button strong {
+  color: #b45324;
+}
+
+.adm-shell .adm-module-list button > svg {
+  color: #a9441c;
+}
+
+.adm-shell .adm-progress-track {
+  background: #f0e4d9;
+}
+
+.adm-shell .adm-donut-center {
+  background: #ffffff;
+}
+
+/* =========================================
+   STUDENT PROFILE
+========================================= */
+
+.adm-shell .svp-information-item {
+  background:
+    linear-gradient(
+      145deg,
+      #faf8f5,
+      #f4eee8
+    );
+
+  border-color: #eee5dd;
+}
+
+.adm-shell .svp-information-item span {
+  color: var(--eng-muted);
+}
+
+.adm-shell .svp-information-item strong {
+  color: var(--eng-text);
+}
+
+.adm-shell .svp-avatar,
+.adm-shell .adm-large-avatar {
+  background: rgba(255, 235, 215, 0.13);
+  border-color: rgba(255, 213, 177, 0.28);
+  color: #ffffff;
+}
+
+.adm-shell .svp-empty {
+  background: #faf8f5;
+  border-color: #e5d8ce;
+  color: #ad9481;
+}
+
+.adm-shell .svp-add-link {
+  background: #f5e7db;
+  color: #9a431d;
+}
+
+.adm-shell .svp-add-link:hover {
+  background: #efdbc9;
+}
+
+/* =========================================
+   REPORT CARDS
+========================================= */
+
+.adm-shell .adm-report-card {
+  background:
+    linear-gradient(
+      145deg,
+      #fdfcfa,
+      #f7f2ed
+    );
+
+  border-color: var(--eng-border);
+}
+
+.adm-shell .adm-report-card h3 {
+  color: var(--eng-text);
+}
+
+.adm-shell .adm-report-card p {
+  color: var(--eng-muted);
+}
+
+.adm-shell .adm-footer {
+  color: var(--eng-muted);
+}
+
+/* =========================================
+   LANDING PAGE
+========================================= */
+
+.lp-page {
+  background: #f4f2ef;
+  color: var(--eng-text);
+}
+
+.lp-page .lp-navbar {
+  background: #ffffff;
+  border-bottom-color: var(--eng-border);
+}
+
+.lp-page .lp-logo {
+  background: var(--eng-accent-gradient);
+  color: #ffffff;
+  box-shadow: var(--eng-glow);
+}
+
+.lp-page .lp-brand h2 {
+  color: #17181c;
+}
+
+.lp-page .lp-brand p {
+  color: var(--eng-muted);
+}
+
+.lp-page .lp-nav a {
+  color: #3f3b38;
+}
+
+.lp-page .lp-nav a:hover {
+  color: #b45324;
+}
+
+.lp-page .lp-nav button {
+  background: var(--eng-accent-gradient);
+  color: #ffffff;
+  box-shadow: var(--eng-glow);
+}
+
+/* Landing page radiant banner */
+
+.lp-page .lp-hero {
+  background: var(--eng-radiant-gradient);
+  color: #ffffff;
+}
+
+.lp-page .lp-hero h1 {
+  color: #ffffff;
+}
+
+.lp-page .lp-hero p {
+  color: #f0ded0;
+}
+
+.lp-page .lp-tag {
+  background: rgba(255, 213, 177, 0.09);
+  border-color: rgba(255, 213, 177, 0.25);
+  color: #ffd4b0;
+}
+
+.lp-page .lp-primary {
+  background:
+    linear-gradient(
+      135deg,
+      #ffffff,
+      #f5e7db
+    );
+
+  color: #783a20;
+}
+
+.lp-page .lp-primary:hover {
+  background: #ffdfc2;
+}
+
+.lp-page .lp-preview {
+  background: #fcfaf7;
+
+  box-shadow:
+    0 25px 65px rgba(0, 0, 0, 0.25);
+}
+
+.lp-page .lp-preview-header {
+  background:
+    linear-gradient(
+      120deg,
+      #17181b,
+      #783a20,
+      #b45324
+    );
+
+  color: #ffffff;
+}
+
+.lp-page .lp-preview-profile {
+  background: #f6ede5;
+}
+
+.lp-page .lp-preview-profile strong,
+.lp-page .lp-preview-grid div {
+  color: #3d281e;
+}
+
+.lp-page .lp-preview-profile p {
+  color: var(--eng-muted);
+}
+
+.lp-page .lp-avatar,
+.lp-page .lp-feature-icon {
+  background:
+    linear-gradient(
+      135deg,
+      #f9eee5,
+      #efd0b8
+    );
+
+  color: #b45324;
+}
+
+.lp-page .lp-preview-grid div {
+  background: #faf7f3;
+  border-color: #e8ddd3;
+}
+
+.lp-page .lp-preview-footer {
+  color: var(--eng-muted);
+}
+
+/* Landing page features */
+
+.lp-page .lp-features {
+  background: #f4f2ef;
+}
+
+.lp-page .lp-section-label {
+  color: #b45324;
+}
+
+.lp-page .lp-features h2,
+.lp-page .lp-cta h2 {
+  color: var(--eng-text);
+}
+
+.lp-page .lp-section-description {
+  color: var(--eng-muted);
+}
+
+.lp-page .lp-feature-card {
+  background: #ffffff;
+  border-color: var(--eng-border);
+  box-shadow: var(--eng-shadow);
+}
+
+.lp-page .lp-feature-card:hover {
+  border-color: #d9b49a;
+  box-shadow: var(--eng-glow);
+}
+
+.lp-page .lp-feature-card h3 {
+  color: var(--eng-text);
+}
+
+.lp-page .lp-feature-card p {
+  color: var(--eng-muted);
+}
+
+.lp-page .lp-cta {
+  background: #ffffff;
+}
+
+.lp-page .lp-cta p {
+  color: var(--eng-muted);
+}
+
+.lp-page .lp-cta button {
+  background: var(--eng-accent-gradient);
+  color: #ffffff;
+  box-shadow: var(--eng-glow);
+}
+
+/* Landing page footer */
+
+.lp-page .lp-footer {
+  background:
+    linear-gradient(
+      135deg,
+      #101114,
+      #29201a
+    );
+
+  color: #ffffff;
+}
+
+.lp-page .lp-footer p {
+  color: #c8b7a9;
+}
+
+/* =========================================
+   ADMINISTRATOR LOGIN
+========================================= */
+
+.lp-login-overlay {
+  background: rgba(15, 13, 11, 0.72);
+}
+
+.lp-login-overlay .lp-login-card {
+  background: #ffffff;
+
+  box-shadow:
+    0 25px 80px rgba(0, 0, 0, 0.28);
+}
+
+.lp-login-overlay .lp-login-icon {
+  background:
+    linear-gradient(
+      135deg,
+      #f9eee5,
+      #efd0b8
+    );
+
+  color: #b45324;
+}
+
+.lp-login-overlay .lp-login-card h2 {
+  color: var(--eng-text);
+}
+
+.lp-login-overlay .lp-login-card p {
+  color: var(--eng-muted);
+}
+
+.lp-login-overlay .lp-login-card label {
+  color: #3f3027;
+}
+
+.lp-login-overlay .lp-login-card input {
+  background: #faf8f5;
+  border-color: #e5ddd6;
+  color: var(--eng-text);
+}
+
+.lp-login-overlay .lp-login-card input:focus {
+  border-color: #b45324;
+
+  box-shadow:
+    0 0 0 3px rgba(180, 83, 36, 0.1);
+}
+
+.lp-login-overlay .lp-login-submit {
+  background: var(--eng-accent-gradient);
+  color: #ffffff;
+  box-shadow: var(--eng-glow);
+}
+
+.lp-login-overlay .lp-password-toggle {
+  color: #9a431d;
+}
+
+.lp-login-overlay .lp-login-close {
+  background: #f5eee7;
+  color: #783a20;
+}
+
+.lp-login-overlay .lp-login-back {
+  color: #9a431d;
+}
+
+.lp-login-overlay .lp-login-card .lp-login-error {
+  color: #be123c;
+}
+
+.lp-login-overlay .lp-login-footer {
+  color: #91847a;
+  border-color: #e8e2dc;
+}
+

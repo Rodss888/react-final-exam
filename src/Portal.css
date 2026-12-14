@@ -800,3 +800,222 @@
     font-size: 23px;
   }
 }
+
+/* ==============================
+   STUDENT ACCOUNT DROPDOWN
+================================= */
+
+.sp-account-wrapper {
+  position: relative;
+  z-index: 80;
+}
+
+.sp-shell .sp-account-trigger {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: transparent;
+  border: none;
+  border-radius: 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.sp-shell .sp-account-trigger:hover {
+  background: #eff6ff;
+}
+
+.sp-account-name strong {
+  display: block;
+  color: #163b65;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.sp-account-name p {
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.sp-account-arrow {
+  display: flex;
+  align-items: center;
+  color: #64748b;
+  margin-left: 8px;
+  transition: transform 0.2s ease;
+}
+
+.sp-account-trigger[aria-expanded="true"] .sp-account-arrow {
+  transform: rotate(180deg);
+}
+
+/* Dropdown container */
+
+.sp-account-dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 275px;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.15);
+  animation: accountDropdown 0.2s ease;
+}
+
+@keyframes accountDropdown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Account information */
+
+.sp-dropdown-heading {
+  padding: 16px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.sp-dropdown-heading span {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  color: #94a3b8;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.sp-dropdown-heading strong {
+  font-size: 15px;
+  color: #163b65;
+}
+
+.sp-dropdown-heading p {
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+/* Account menu buttons */
+
+.sp-shell .sp-account-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: none;
+  background: transparent;
+  border-radius: 9px;
+  color: #163b65;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.sp-shell .sp-account-option svg {
+  flex-shrink: 0;
+  color: #2563eb;
+}
+
+.sp-shell .sp-account-option:hover {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+/* Logout button */
+
+.sp-shell .sp-logout {
+  color: #dc2626;
+}
+
+.sp-shell .sp-logout svg {
+  color: #dc2626;
+}
+
+.sp-shell .sp-logout:hover {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* ==============================
+   REGISTRATION MODAL
+================================= */
+
+.sp-register-card {
+  max-width: 490px;
+  max-height: calc(100dvh - 40px);
+  overflow-y: auto;
+}
+
+.sp-register-card .lp-login-icon {
+  color: #2563eb;
+}
+
+.sp-register-card form {
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.sp-register-card form label {
+  margin-top: 3px;
+}
+
+.sp-register-card .lp-login-submit {
+  margin-top: 12px;
+}
+
+.sp-register-card input[type="date"] {
+  min-height: 48px;
+  color-scheme: light;
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 550px) {
+  .sp-account-name {
+    display: none;
+  }
+
+  .sp-shell .sp-account-trigger {
+    padding: 6px;
+    gap: 5px;
+  }
+
+  .sp-account-arrow {
+    margin-left: 0;
+  }
+
+  .sp-account-dropdown {
+    width: 240px;
+  }
+
+  .sp-register-card {
+    padding: 25px 20px;
+  }
+
+  .sp-register-card .lp-login-icon {
+    width: 55px;
+    height: 55px;
+    margin-bottom: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sp-account-dropdown {
+    animation: none;
+  }
+}
