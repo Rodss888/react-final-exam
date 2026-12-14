@@ -1,0 +1,802 @@
+
+/* ==============================
+   STUDENT PORTAL - GLOBAL LAYOUT
+================================= */
+
+.sp-shell {
+  --primary: #2563eb;
+  --navy: #163b65;
+  --light-blue: #dbeafe;
+  --background: #edf2f8;
+  --muted: #64748b;
+  --border: #e5eaf2;
+
+  display: grid;
+  grid-template-columns: 255px minmax(0, 1fr);
+  min-height: 100vh;
+  background: var(--background);
+  color: #1e293b;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.sp-shell[hidden],
+.sp-original-manager[hidden] {
+  display: none;
+}
+
+.sp-shell * {
+  box-sizing: border-box;
+}
+
+.sp-shell h1,
+.sp-shell h2,
+.sp-shell h3,
+.sp-shell p {
+  margin: 0;
+}
+
+.sp-shell button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* ==============================
+   SIDEBAR
+================================= */
+
+.sp-sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  background: #ffffff;
+  border-right: 1px solid var(--border);
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.sp-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 42px;
+}
+
+.sp-logo {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  background: var(--primary);
+  border-radius: 12px;
+}
+
+.sp-brand h2 {
+  font-size: 19px;
+  color: var(--navy);
+  letter-spacing: -0.7px;
+}
+
+.sp-brand span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.sp-shell .sp-menu-label {
+  color: #94a3b8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  padding: 0 12px;
+  margin-bottom: 14px;
+}
+
+.sp-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.sp-shell .sp-nav-item {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 12px;
+  padding: 13px 12px;
+  width: 100%;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.sp-nav-item svg {
+  flex-shrink: 0;
+}
+
+.sp-shell .sp-nav-item:hover {
+  background: #eff6ff;
+  color: var(--primary);
+}
+
+.sp-shell .sp-nav-item.sp-active {
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+.sp-sidebar-bottom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 25px;
+  border-top: 1px solid var(--border);
+}
+
+.sp-sidebar-bottom strong,
+.sp-topbar-profile strong {
+  font-size: 12px;
+  color: #1e293b;
+}
+
+.sp-sidebar-bottom p,
+.sp-topbar-profile p {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* ==============================
+   MAIN CONTENT AND TOPBAR
+================================= */
+
+.sp-main {
+  min-width: 0;
+}
+
+.sp-topbar {
+  min-height: 88px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 20px 30px;
+  border-bottom: 1px solid var(--border);
+  gap: 15px;
+}
+
+.sp-topbar h2 {
+  font-size: 23px;
+  color: var(--navy);
+}
+
+.sp-topbar p {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+.sp-topbar-left,
+.sp-topbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sp-small-avatar {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.sp-content {
+  max-width: 1500px;
+  margin: auto;
+  padding: 28px;
+}
+
+/* ==============================
+   WELCOME BANNER
+================================= */
+
+.sp-welcome {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 35px;
+  min-height: 200px;
+  background: linear-gradient(
+    120deg,
+    #12365e,
+    #1d4ed8,
+    #60a5fa
+  );
+  color: #ffffff;
+  border-radius: 18px;
+  margin-bottom: 24px;
+}
+
+.sp-welcome-text {
+  position: relative;
+  z-index: 1;
+}
+
+.sp-welcome-text span {
+  color: #bfdbfe;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.sp-welcome h1 {
+  color: #ffffff;
+  font-size: clamp(25px, 3vw, 40px);
+  margin: 14px 0;
+}
+
+.sp-shell .sp-welcome p {
+  color: #dbeafe;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.sp-welcome-icon {
+  color: #ffffff;
+  opacity: 0.3;
+  padding: 10px 25px;
+}
+
+/* ==============================
+   STUDENT INFORMATION
+================================= */
+
+.sp-panel {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 15px rgba(30, 64, 175, 0.035);
+  margin-bottom: 24px;
+}
+
+.sp-panel-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--primary);
+  padding-bottom: 17px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 20px;
+}
+
+.sp-panel-heading h2 {
+  font-size: 18px;
+  color: var(--navy);
+}
+
+.sp-profile {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 6px 0 24px;
+}
+
+.sp-avatar {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  border-radius: 18px;
+  background: linear-gradient(
+    135deg,
+    #dbeafe,
+    #bfdbfe
+  );
+  color: #1d4ed8;
+  font-weight: 700;
+  font-size: 25px;
+}
+
+.sp-profile h3 {
+  color: #163b65;
+  font-size: 23px;
+  margin-bottom: 5px;
+}
+
+.sp-profile p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.sp-info-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.sp-info-list > div {
+  padding: 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #f5f8fc;
+  border-radius: 9px;
+}
+
+.sp-info-list span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.sp-info-list strong {
+  color: #1e293b;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/* ==============================
+   DASHBOARD CARDS
+================================= */
+
+.sp-section-title {
+  margin: 30px 0 18px;
+}
+
+.sp-section-title h2 {
+  font-size: 21px;
+  color: var(--navy);
+  margin-bottom: 5px;
+}
+
+.sp-section-title p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.sp-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.sp-shell .sp-shortcut {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 185px;
+  padding: 22px;
+  text-align: left;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.03);
+  transition: 0.2s ease;
+}
+
+.sp-shell .sp-shortcut:hover {
+  transform: translateY(-4px);
+  border-color: #93c5fd;
+  box-shadow: 0 9px 25px rgba(37, 99, 235, 0.09);
+}
+
+.sp-card-icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: var(--primary);
+  background: #e0edff;
+}
+
+.sp-shortcut h3 {
+  font-size: 16px;
+  color: var(--navy);
+}
+
+.sp-shortcut p {
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.sp-card-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: auto;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ==============================
+   ACADEMIC RECORDS TABLES
+================================= */
+
+.sp-table-wrapper {
+  overflow-x: auto;
+}
+
+.sp-shell .sp-table {
+  display: table;
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  border: none;
+  margin: 0;
+  font-size: 13px;
+}
+
+.sp-shell .sp-table thead {
+  background: #eaf2ff;
+  color: var(--navy);
+}
+
+.sp-shell .sp-table th {
+  font-size: 12px;
+  text-align: left;
+  padding: 15px;
+}
+
+.sp-shell .sp-table td {
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.sp-shell .sp-table tbody tr:hover {
+  background: #ffffff;
+}
+
+.sp-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  min-height: 220px;
+  color: #94a3b8;
+}
+
+.sp-empty p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ==============================
+   ORIGINAL STUDENT MANAGEMENT
+================================= */
+
+.sp-shell .sp-manager-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  padding: 12px 18px;
+  background: #ffffff;
+  color: var(--primary);
+  border: 1px solid #bfdbfe;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.sp-shell .sp-manager-button:hover {
+  background: #dbeafe;
+}
+
+.sp-back-button {
+  margin: 20px 30px 0;
+  padding: 13px 20px;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 8px;
+}
+
+/* ==============================
+   FOOTER
+================================= */
+
+.sp-footer {
+  text-align: center;
+  padding: 35px 10px 10px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+/* ==============================
+   RESPONSIVE NAVIGATION
+================================= */
+
+.sp-shell .sp-menu-toggle {
+  display: none;
+  background: #eaf2ff;
+  color: var(--primary);
+  padding: 10px;
+}
+
+.sp-shell .sp-overlay {
+  display: none;
+}
+
+.sp-shell button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+  .sp-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Small tablets and mobile */
+@media (max-width: 850px) {
+  .sp-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sp-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 255px;
+    height: 100dvh;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+    z-index: 100;
+  }
+
+  .sp-sidebar.sp-open {
+    transform: translateX(0);
+  }
+
+  .sp-shell .sp-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.4);
+    border-radius: 0;
+    z-index: 99;
+  }
+
+  .sp-shell .sp-menu-toggle {
+    display: grid;
+    place-items: center;
+  }
+
+  .sp-topbar {
+    padding: 17px 20px;
+  }
+
+  .sp-content {
+    padding: 20px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 550px) {
+  .sp-content {
+    padding: 14px;
+  }
+
+  .sp-topbar {
+    padding: 14px;
+  }
+
+  .sp-topbar h2 {
+    font-size: 17px;
+  }
+
+  .sp-topbar p {
+    font-size: 10px;
+  }
+
+  .sp-topbar-profile > div:last-child {
+    display: none;
+  }
+
+  .sp-welcome {
+    padding: 25px;
+    min-height: 180px;
+  }
+
+  .sp-welcome-icon {
+    display: none;
+  }
+
+  .sp-panel {
+    padding: 18px;
+  }
+
+  .sp-profile h3 {
+    font-size: 18px;
+  }
+
+  .sp-info-list,
+  .sp-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sp-shell .sp-shortcut {
+    min-height: 160px;
+  }
+}
+
+/* Rodney's Student Management System */
+
+.rm-manager {
+  max-width: 1200px;
+  margin: 25px auto;
+  padding: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e293b;
+}
+
+.rm-manager .rm-header {
+  background: linear-gradient(120deg, #12365e, #2563eb);
+  color: #ffffff;
+  padding: 35px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.rm-manager .rm-header h1 {
+  color: #ffffff;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.rm-manager .rm-header p {
+  color: #dbeafe;
+  font-size: 14px;
+}
+
+.rm-manager .rm-panel {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 24px;
+  border: 1px solid #e2e8f0;
+}
+
+.rm-manager h2 {
+  color: #163b65;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.rm-manager form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 12px;
+}
+
+.rm-manager input {
+  min-width: 0;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 14px;
+}
+
+.rm-manager input:focus {
+  outline: 2px solid #93c5fd;
+  border-color: #2563eb;
+}
+
+.rm-manager button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.rm-manager form button {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.rm-manager form button:hover {
+  background: #1d4ed8;
+}
+
+.rm-manager .rm-clear {
+  background: #fee2e2;
+  color: #b91c1c;
+  margin: 16px 0;
+}
+
+.rm-manager .rm-clear:disabled {
+  background: #e2e8f0;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.rm-manager .rm-delete {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.rm-manager .rm-table-wrapper {
+  overflow-x: auto;
+}
+
+.rm-manager table {
+  width: 100%;
+  min-width: 500px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.rm-manager th {
+  background: #e0edff;
+  color: #163b65;
+  padding: 15px;
+}
+
+.rm-manager td {
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.rm-manager tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.rm-manager .rm-table-wrapper > p {
+  text-align: center;
+  padding: 40px 15px;
+  background: #f8fafc;
+  border-radius: 10px;
+  color: #64748b;
+}
+
+@media (max-width: 850px) {
+  .rm-manager form {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .rm-manager {
+    padding: 15px;
+  }
+
+  .rm-manager form {
+    grid-template-columns: 1fr;
+  }
+
+  .rm-manager .rm-header {
+    padding: 24px;
+  }
+
+  .rm-manager .rm-header h1 {
+    font-size: 23px;
+  }
+}
